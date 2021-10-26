@@ -7,6 +7,7 @@
 - `constants/species.const`
 
 **3. Create Front/Backsprite and Icon**
+
 Frontsprite holds palette and backsprite holds shiny palette. Center front and backsprites and adjust `include/data/pokemon/{player, opponent}_y.h` as well as potentially `include/data/pokemon/altitude.h`.
 
 Add records to `include/data/pokemon/*`
