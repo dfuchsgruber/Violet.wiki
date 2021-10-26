@@ -7,9 +7,9 @@
 - `constants/species.const`
 
 **3. Create Front/Backsprite and Icon**
-- `src/pokemon/frontsprite.c`
-- `src/pokemon/backsprite.c`
-- `src/pokemon/icon.c`
+Frontsprite holds palette and backsprite holds shiny palette. Center front and backsprites and adjust `include/data/pokemon/{player, opponent}_y.h` as well as potentially `include/data/pokemon/altitude.h`.
+
+Add records to `include/data/pokemon/*`
 
 **4. Update PokeAPI data**
 In `pokeapi/updates.json`:
