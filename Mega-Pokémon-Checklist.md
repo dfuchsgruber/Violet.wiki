@@ -19,6 +19,10 @@ In `pokeapi/updates.json`:
 **5. Update mega evolution table**
 - `src/battle/mega/mega`, the field `mega_evolutions`
 
+**6. Cry**
+- `src/pokemon/cry_forward.c`
+- `src/pokemon/cry_backward.c`
+
 # Testing
 Run the following tests at minimum:
 - Send out and mega evolve the base species in battle
