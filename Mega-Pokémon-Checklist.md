@@ -21,8 +21,8 @@ In `pokeapi/updates.json`:
 - `src/battle/mega/mega`, the field `mega_evolutions`
 
 **6. Cry**
-- `src/pokemon/cry_forward.c`
-- `src/pokemon/cry_backward.c`
+- `data/pokemon/cry_forward.h`
+- `data/pokemon/cry_backward.h`
 
 # Testing
 Run the following tests at minimum:
